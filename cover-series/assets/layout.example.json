@@ -1,0 +1,18 @@
+{
+  "width":1080, "height":1440,
+  "approvedPNG":"proofs/v1.png",
+  "fonts":{"heavy":{"file":"fonts/your-font.ttf","ps":"YourFont-Black"}},
+  "layers":[
+    {"kind":"image","name":"无字纸纹","src":"paper.png","fit":"cover"},
+    {"kind":"text","name":"主标题","text":"光影课","font":"heavy","x":50,"y":402,"size":394,"sx":0.82,"maxWidth":990,"color":"#0024A9",
+     "adapt":{"1x1":{"x":58,"y":432,"size":437,"sx":0.94,"maxWidth":1310},"4x3":{"x":60,"y":505,"size":518,"sx":0.8,"maxWidth":1280}}},
+    {"kind":"smart","name":"人物","src":"person.png","anchor":1,
+     "adapt":{"4x3":{"x":660,"y":-240,"width":1260,"height":1680}}},
+    {"name":"副题与色条","layers":[
+      {"kind":"polygon","name":"底条","points":[[48,729],[493,691],[505,826],[60,865]],"color":"#0024A9",
+       "adapt":{"1x1":{"points":[[70,710],[625,662],[640,830],[85,878]]},"4x3":{"points":[[80,783],[788,720],[808,929],[99,992]]}}},
+      {"kind":"text","name":"副题","text":"一束侧光","font":"heavy","x":77,"y":830,"size":101,"sx":0.95,"maxWidth":404,"degrees":-5,"color":"#FFF9EE",
+       "adapt":{"1x1":{"x":108,"y":837,"size":126,"maxWidth":493},"4x3":{"x":122,"y":946,"size":165,"maxWidth":634}}}
+    ]}
+  ]
+}

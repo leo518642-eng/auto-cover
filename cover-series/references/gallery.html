@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>封面参考簿 · 43 个案例与 4 张设计对照</title>
+<style>
+*{box-sizing:border-box}body{--blue:#13399f;--black:#171921;--mute:#5b6070;margin:0;background:#f7f6f1;color:var(--black);font:15px/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+button,input,textarea{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;text-align:left}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #5675ed;outline-offset:4px}
+.wrap{max-width:1430px;margin:auto;padding:32px clamp(18px,5vw,80px) 38px}
+header{border-top:4px solid var(--blue);padding:16px 0 21px;display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:end}
+.kicker,.code,.label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1.6px;color:var(--blue)}.kicker{grid-column:1/-1;display:flex;justify-content:space-between}
+h1{font-size:clamp(38px,5vw,70px);line-height:1.22;letter-spacing:-.04em;margin:6px 0 12px;font-weight:900}header p{color:var(--mute);margin:0;max-width:680px}
+#query{max-width:100%;width:280px;background:white;border:1px solid #c9c9c6;border-radius:6px;padding:11px 15px;font-size:15px}
+#tabs{display:flex;gap:5px 9px;flex-wrap:wrap;padding:14px 0;border-block:1px solid #cbcbd1}
+#tabs button{font-size:14px;font-weight:560;padding:6px 12px;border-radius:5px}
+#tabs button:hover{background:#e2e6f4}#tabs button[aria-pressed=true],.copy{background:var(--blue);color:white}
+#status{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);padding:16px 0 14px}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px clamp(15px,2.2vw,32px)}
+.card{display:flex;flex-direction:column;min-width:0}.art{display:block;width:100%;background-position:center;background-repeat:no-repeat;box-shadow:inset 0 0 0 1px #0000000c;overflow:hidden;background-color:#eae8e1;align-self:center}
+.card .art{transition:transform .2s}.card:hover .art{transform:translateY(-3px)}.card:hover strong{color:var(--blue)}.caption{margin-top:12px;font-weight:600;font-size:17px}.code{display:inline-block;letter-spacing:.4px;font-size:13px;margin-right:9px;border-bottom:2px solid #1542c3;vertical-align:2px}
+.letter{font-size:14px;color:var(--mute);margin-top:3px}.note{color:var(--mute);font-size:13px;border-top:1px solid #ccc;margin-top:40px;padding:16px 0}#empty{padding:40px 0}
+dialog{color:inherit;background:#faf9f5;width:min(900px,94vw);padding:0;border:0;border-radius:10px;max-height:92dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#111529ba}.modalhead{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border-bottom:1px solid #d7d7d5;position:sticky;top:0;background:#faf9f5;z-index:2}.x{font-size:24px;line-height:1;padding:4px 7px}.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:24px}
+#show{display:grid;align-items:center;align-content:center;justify-items:center;gap:10px}#hero{max-width:420px}#original{color:var(--blue);text-decoration:underline;text-underline-offset:4px;font-size:14px}
+h2{margin:6px 0 15px;font-size:28px;line-height:1.4}#idea{font-size:17px;line-height:1.8;margin:10px 0 18px}
+#style{font-weight:600;color:var(--blue)}textarea{resize:none;width:100%;border:1px solid #d6d5d2;background:#fff;padding:12px;line-height:1.6;border-radius:6px;font-size:14px;margin:5px 0 12px;display:block}
+.copy{display:block;width:100%;text-align:center;padding:10px 16px;font-weight:650;border-radius:6px}.meta{font-size:13px;color:var(--mute);margin:14px 0 0}
+#browse{display:flex;gap:10px;margin-left:auto;margin-right:12px}#browse button{font-size:14px;padding:4px 8px}
+@media(min-width:1250px){#grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:975px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){header{display:block}#query{width:100%;margin-top:14px;font-size:16px}.wrap{padding-top:16px}h1{margin-top:12px}.kicker{font-size:10px}.body{grid-template-columns:1fr;padding:15px 18px;gap:15px}#hero{max-width:265px}#tabs{gap:4px}#tabs button{font-size:13px;padding:7px 9px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.caption{font-size:15px;line-height:1.5;margin-top:9px}.letter{font-size:12px}.modalhead{padding:9px 13px}#browse{gap:4px;margin-right:6px}.code{font-size:12px;margin-right:6px}h2{font-size:21px}#idea{font-size:15px}#status{font-size:12px}.label{letter-spacing:.4px}}
+</style>
+<div class="wrap">
+<header><div class="kicker"><span>COVER SERIES &nbsp; / &nbsp; V2.1</span><span>43 个案例 ＋ 4 张设计对照</span></div>
+<div><h1>封面参考簿</h1><p>点开喜欢的封面，看它怎么用字、怎么留白。下次可以直接说「用 D02 的排版，字换成 A07 那种细白手写」。</p></div>
+<input id="query" type="search" aria-label="搜索案例" placeholder="找编号、场景、字体或颜色"></header>
+<nav id="tabs" aria-label="参考风格"></nav><div id="status"><span id="count" aria-live="polite"></span><span>点开案例，可复制参考要求</span></div>
+<main id="grid"></main><div id="empty" hidden>这组没找到。<button id="clear" style="color:#163eaa;text-decoration:underline">查看全部案例</button></div>
+<footer class="note">A、D、E 组来自番茄Cut，B 组来自春芽每日观察，C 组来自小火山视觉设计。按你上传的参考拼图整理。F 组为本次设计过程的对照稿。样图用于选版和审美参考，发布时使用本期素材、标题和署名。</footer></div>
+<dialog id="detail" aria-labelledby="title"><div class="modalhead"><span id="ref" class="label"></span><span id="browse"><button id="prev">← 上张</button><button id="next">下张 →</button></span><button class="x" aria-label="关闭" id="close">×</button></div>
+<div class="body"><div id="show"><div id="hero" class="art" role="img"></div><button id="original">查看整张参考图</button></div>
+<div><h2 id="title"></h2><div id="style"></div><p id="idea"></p><label for="prompt" class="label">可直接发给封面 Skill</label>
+<textarea rows="5" readonly id="prompt"></textarea><button class="copy" id="copy">复制参考要求</button><p id="meta" class="meta"></p></div></div>
+</dialog>
+<script>
+const items=[["A01", "户外骑行", "白色细笔字，黄红点色", "人物朝画内运动，左侧深色区排字。白边只勾最容易混进背景的轮廓。", "A", [17, 25, 338, 451]], ["A02", "朋友弹琴", "玫红粗手写，浅黄小图形", "标题顺着所有人头顶的空白起伏，小音符呼应乐器。多人脸之间留干净。", "A", [371, 25, 338, 451]], ["A03", "人小墙面大", "淡黄窄长手写", "三行字铺满墙面，末笔接长箭头，引向右下角的人。", "A", [725, 25, 338, 451]], ["A04", "多段旅行记录", "细长拉丁字配中文衬线，绿粉撞色", "上下用纯色衬托小人物，中间一张宽景讲清地点。适合已有多张旅行素材。", "A", [17, 495, 338, 451]], ["A05", "示范写字", "黄白干笔粗字，细字补充", "把动词放在笔尖指向处，人物靠右下。缩小后先读懂要学什么。", "A", [371, 495, 338, 451]], ["A06", "复古综艺教程", "黑底白字纸签，玫红斜体", "道具占上半幅，人物压住下方撕纸。两层纸足够交代前后。", "A", [725, 495, 338, 451]], ["A07", "冬日散步", "细白长字，小红点", "顺枯草的竖线排短句，右边给人物回头的动作，保留脚下路面。", "A", [17, 964, 338, 451]], ["A08", "白色展厅", "深蓝粗字，粉色空心字", "大题在上，小人在下。用一条弯线把字和动作连上，保留空间的空旷感。", "A", [371, 964, 338, 451]], ["A09", "海边旅行", "黄、粉宽笔字，白色短句", "用海天分界分出标题层级，人物头部穿过字间空隙。避免三行同样抢眼。", "A", [725, 964, 338, 451]], ["B01", "多件单品分享", "紧凑白粗黑体，深红底", "多图在上半区列出细节，下方用短句归纳。仅在本期有多件实物时采用。", "B", [61, 90, 281, 376]], ["B02", "低机位穿搭", "白色高对比宋体，冷蓝底", "两行大字贴合天际，帽顶轻压标题下沿。服装是画面里最暖的颜色。", "B", [405, 90, 281, 376]], ["B03", "彩色实拍教程", "白色方头手写，浅粉点题", "标题落在同色大墙上，沿水流或工具方向做一根短引线。", "B", [733, 90, 281, 376]], ["B04", "手捧花束", "明黄连笔字", "标题沿肩膀横向展开，角落线描呼应花束。保留衣料质感和中间的空白。", "B", [61, 542, 281, 375]], ["B05", "人和宠物", "奶白色细手写", "把人和宠物的接触点留给照片，短句下沉到沙发暗处，收尾略微抬高。", "B", [405, 542, 281, 375]], ["B06", "夜景双人", "粉色圆胖字", "从衣服取一个亮色。两个人的头部压住标题下边，轮廓和拥抱动作保持连贯。", "B", [733, 542, 281, 375]], ["B07", "电脑与讲解", "白色粗黑体，黄色小标", "屏幕在上，下方深色区域放两行结论。只保留读者确实需要的补充信息。", "B", [61, 995, 284, 374]], ["B08", "正面演讲", "粉色中粗黑体，浅色小字", "眼神和麦克风留在上方。长句按意思拆成两行，落在人物胸线以下。", "B", [397, 994, 284, 379]], ["B09", "访谈系列", "同字号粉色黑体", "沿用上一期的标题基线和左右边距，换人时调整照片裁切，避免题字碰到下巴。", "B", [731, 994, 286, 379]], ["C01", "黑白人像拼贴", "钴蓝窄字条，反白标题", "两三块纸条错开微倾。给发丝一点遮挡，纸纹和印刷颗粒集中在局部。", "C", [14, 14, 346, 466]], ["C02", "远景剪影", "极窄衬线，蓝色签字笔", "用大字压住上沿，远处小人和长影占底部。保留中部的大块安静空间。", "C", [370, 14, 341, 466]], ["C03", "帽子和半身特写", "黑蓝窄粗体", "上方两级标题，帽檐连到字底。只借轮廓关系，本期人脸保持完整。", "C", [721, 14, 346, 466]], ["C04", "坐姿与道具", "钴蓝高字重，黑色弧线", "人像置于大字前，手持物附近安排一条短副题。弧线从人物身后穿过。", "C", [14, 490, 346, 462]], ["C05", "坐姿全身肖像", "窄粗大标题，红色连笔", "主标题横贯上方，人物落在标题下方，细线顺着座椅斜向伸展。", "C", [370, 490, 341, 462]], ["C06", "侧身时装", "深蓝高反差衬线", "人穿过刊头与下部色块的交界，视线前方留空。只借字的比例，不带入品牌。", "C", [721, 490, 346, 462]], ["C07", "手举物件", "蓝底白窄字", "有真实牌子时让文字跟随透视。没牌子时只借大块蓝色和大留白，不遮脸。", "C", [14, 962, 346, 465]], ["C08", "跳跃或舞蹈", "浅色曲线字，深蓝底", "字势呼应身体弧度，脚下留落点。装饰只沿动作展开，别盖住四肢。", "C", [370, 962, 341, 465]], ["C09", "逆光夏日", "倾斜粗体，浅蓝几何字", "天空做刊头，蓝色色块沿一侧收边，呼应手势的一笔亮色即可。", "C", [721, 962, 346, 465]], ["D01", "室内弹琴", "细白笔字，单个绿色重点", "在头顶和琴颈间排错落短句。只放大一个真实关键词或数字。", "D", [17, 25, 338, 451]], ["D02", "草地半躺", "宽白马克笔，黄线和细红心", "字沿身体上方的斜线排布，最后一行收短，给视线和肩线留空。", "D", [371, 25, 338, 451]], ["D03", "户外个人经验", "玫红与青柠粗字", "上下分别放主题和结果，中间用小白字衔接。避开脸和双手。", "D", [725, 25, 338, 451]], ["D04", "林间攀爬", "红棕手写，白色纸块", "字条沿活动轨迹分组轮转。保留一个明确起点，别让阅读顺序打结。", "D", [17, 495, 338, 451]], ["D05", "大表情近景", "草绿超大字，黑白细字", "关键词压在发顶后，余句顺两侧脸颊排。眼睛看的位置留一处短批注。", "D", [371, 495, 338, 451]], ["D06", "持物讲解", "青柠长字，白色手写", "把小标题放进手里已有道具的轮廓，主句沿握柄一侧排列。", "D", [725, 495, 338, 451]], ["D07", "家居展示", "白色粗黑体，亮黄短线", "上方短题与透视方向呼应，第二行跟随地面斜线，手指指向要展示的位置。", "D", [17, 964, 338, 451]], ["D08", "暖光沙发", "白色细长手写，单个蓝色标记", "让最暗的那面墙承接两三行松散短句。伸展开的手臂周围不加字。", "D", [371, 964, 338, 451]], ["D09", "室内趣味教程", "朱红宋体，黄色细轮廓", "大字放在亮墙，细字沿人像斜排。只描与背景颜色接近的局部。", "D", [725, 964, 338, 451]], ["E01", "仰拍举手", "明黄粗手写", "把标题放到手指指向的蓝天里，字组顺楼体倾斜。保留五官。", "E", [17, 25, 338, 451]], ["E02", "广角大头近景", "白色硬笔粗字", "上弧沿帽檐，下弧贴肩线，两侧只容纳极短小字。五官周围留一圈空白。", "E", [371, 25, 338, 451]], ["E03", "相机和拍摄示范", "黄色弧形字，粉色偏移", "标题围绕产品排弧，用断续线指向操作处。辨识产品优先于涂鸦。", "E", [725, 25, 338, 451]], ["E04", "高处俯拍", "黑红粗笔字", "人物在地面中只占小块。沿地砖透视铺字，红色标一个动词或结果。", "E", [17, 495, 338, 451]], ["E05", "圆形框景", "白蓝圆笔字", "文字顺圆框外沿从右上到下方，近处的手仍是最大亮点。", "E", [371, 495, 338, 451]], ["E06", "低角度动作", "橘红毛笔字", "让左右两组字靠着画框走，最后一词变大。中间留给脸和伸向镜头的手。", "E", [725, 495, 338, 451]], ["E07", "箱口向外看", "黑黄干笔字", "借画面上沿的实体平面放题，视线从纸板落到远处人物。不要添加假的纸箱。", "E", [725, 962, 338, 450]], ["F01", "钴蓝杂志 · 竖版", "厚重蓝色大字，反白副题", "发顶压住字的下沿，人物朝向的空处留给副题。这里看的是已确认的版式。", "F", [0, 0, 720, 960]], ["F02", "复古撕纸 · 方版", "干墨颗粒，蓝色撕纸条", "主体靠右，烟雾和标题之间保留空隙。副题的撕纸边缘比背景更明显。", "G", [0, 0, 680, 680]], ["F03", "复古撕纸 · 横版", "左侧大标题，右侧近景", "眼神引向左侧标题。人物和文案与方版保持一致，改变画面中的占比。", "H", [0, 0, 864, 648]], ["F04", "黑底红字 · 早期备选", "高反差衬线与朱红笔触", "用于比较暗底与纸面两种处理。未选方案，不作为默认偏好。", "I", [0, 0, 1080, 1440]]],asset={"A": "boards/A-vlog.jpg", "B": "boards/B-editorial.jpg", "C": "boards/C-magazine.jpg", "D": "boards/D-journal.jpg", "E": "boards/E-perspective.jpg", "F": "cobalt.jpg", "G": "square.jpg", "H": "wide.jpg", "I": "boards/F-noir.png"};
+const $=id=>document.getElementById(id);
+const groups={'*':'全部',A:'生活创意',B:'日常与知识',C:'杂志海报',D:'手写与拼贴',E:'视角与动作',F:'设计对照'};
+const positions=['左上','上中','右上','中左','正中','中右','左下','下中','右下'];
+let current='*', filtered=items, selected=0, full=false;
+for(const [key,title] of Object.entries(groups)){
+ const b=document.createElement('button');b.textContent=key==='*'?title:key+' '+title;b.dataset.group=key;b.onclick=()=>{current=key;render()};$('tabs').append(b)
+}
+function art(el,row,whole=false,card=false){
+ const [id,title,,,source,rect]=row;
+ const [W,H]=id[0]=='F'?rect.slice(2):[1080,1440]
+ const [x,y,w,h]=whole?[0,0,W,H]:rect;
+ el.style.backgroundImage='url("'+asset[source]+'")';
+ el.style.aspectRatio=card?'3/4':w+'/'+h;
+ el.style.backgroundSize=card&&id[0]==='F'?'contain':(100*W/w)+'% '+(100*H/h)+'%';
+ el.style.backgroundPosition=(W>w?100*x/(W-w):50)+'% '+(H>h?100*y/(H-h):50)+'%';
+ el.setAttribute('aria-label',whole?'原图 '+id[0]:id+' '+title)
+}
+function render(){
+ const q=$('query').value.trim().toLowerCase().split(/\s+/);
+ filtered=items.filter(row=> (current==='*'||row[0][0]===current)&&q.every(k=>(row.slice(0,4).join(' ')+groups[row[0][0]]).toLowerCase().includes(k)))
+ for(const btn of $('tabs').children)btn.setAttribute('aria-pressed',btn.dataset.group===current)
+ $('grid').replaceChildren();$('count').textContent=groups[current]+'  /  '+filtered.length+' 张';$('empty').hidden=filtered.length!==0;
+ filtered.forEach((row,i)=>{
+ const b=document.createElement('button');b.className='card';b.innerHTML='<span class="art"></span><span class="caption"><span class="code"></span><strong></strong></span><span class="letter"></span>';
+ art(b.firstElementChild,row,false,true);b.querySelector('.code').textContent=row[0];b.querySelector('strong').textContent=row[1];b.lastElementChild.textContent=row[2];
+ b.onclick=()=>{show(i);$('detail').showModal()};$('grid').append(b)
+ })
+}
+function show(i){
+ selected=(i+filtered.length)%filtered.length;full=false;
+ const row=filtered[selected],[id,t,l,n]=row;art($('hero'),row);
+ $('title').textContent=t;$('style').textContent=l;$('idea').textContent=n;$('ref').textContent=id+' / '+groups[id[0]];
+ $('original').hidden=id[0]==='F';$('original').textContent='查看整张参考图';
+ $('meta').textContent=id[0]==='F'?'本次设计对照 · '+(id==='F04'?'未选方案':'系列封面'):'原图位置 · '+id[0]+' 组'+(id==='E07'?'右下':positions[Number(id.slice(1))-1])+'。只借版式与用字，保留你的照片和文案。';
+ $('prompt').value='请用 $cover-series 参考 '+id+'「'+t+'」的版式和用字，结合我这次的照片调整。保留原人物和指定标题，先给我一张 3:4 竖版，确认后再出方版、横版和分层 PSD。';
+ $('copy').textContent='复制参考要求';$('detail').scrollTop=0
+}
+$('query').oninput=render;$('clear').onclick=()=>{current='*';$('query').value='';render()};
+$('original').onclick=()=>{full=!full;art($('hero'),filtered[selected],full);$('original').textContent=full?'回到单张案例':'查看整张参考图'};
+$('prev').onclick=()=>show(selected-1);$('next').onclick=()=>show(selected+1);
+$('detail').addEventListener('keydown',e=>{if(e.target!==$('prompt')&&['ArrowLeft','ArrowRight'].includes(e.key))show(selected+(e.key==='ArrowLeft'?-1:1))});
+$('close').onclick=()=>$('detail').close();$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()};
+$('copy').onclick=async()=>{const t=$('prompt');let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true}catch{t.focus();t.select();try{ok=document.execCommand('copy')}catch{}}$('copy').textContent=ok?'已复制':'请复制选中的文字'};
+render()
+</script></html>

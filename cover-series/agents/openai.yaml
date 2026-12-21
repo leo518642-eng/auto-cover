@@ -1,0 +1,6 @@
+interface:
+  display_name: "封面设计与多尺寸导出"
+  short_description: "看照片匹配参考图，先出一张主图，确认后自动适配多尺寸"
+  default_prompt: "请用 $cover-series 根据这张照片从参考图库选合适的构图、字形和配色，先给我一张竖版确认。我确认后直接补齐 1:1 方版和 4:3 横版，打包 PNG 和分层 PSD。"
+policy:
+  allow_implicit_invocation: true

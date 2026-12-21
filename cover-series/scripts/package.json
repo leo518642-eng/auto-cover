@@ -1,0 +1,1 @@
+{"name":"cover-series","private":true,"version":"2.1.0","description":"Local multi-format PNG and editable PSD export","engines":{"node":">=18"},"dependencies":{"ag-psd":"34.2.8","@napi-rs/canvas":"1.2.1"}}
